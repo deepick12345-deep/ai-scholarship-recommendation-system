@@ -1,0 +1,4 @@
+scholarship_id,title,field,min_gpa,country,description
+SCH01,Merit STEM Grant,Computer Science AI,3.5,India,Scholarship for undergraduate students studying artificial intelligence and computer science
+SCH02,Women in Tech Fellowship,Data Science,3.2,India,Supports women pursuing machine learning analytics and data science
+SCH03,Global Engineering Award,Engineering,3.0,Global,Funding for engineering students with strong academic performance
